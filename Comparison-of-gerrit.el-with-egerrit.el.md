@@ -1,8 +1,17 @@
-# TODO
+# Differences between egerrit.el/gerrit.el
 
+|Feature | egerrit.el | gerrit.el|
+--- | --- | ---|
+|http requests|curl subprocess|url.el|
+|git calls|git subprocess|magit|
+|support for commenting on changes| ✅  | ❌  |
+|faces|new ones are defined|magit faces are re-used|
+|command selection|??|transient.el menu for uploading/downloading changes|
+
+TODO add more stuff
 
 # Suggestions for egerrit.el/gerrit.el
 
-* Consider using plz.el (soon to be added to elpa.git)
-* Consider using a library that performs git subprocess calls instead of using magit (gerrit.el) or re-inventing the wheel (egerrit.el).
+* Consider using the relatively new plz.el (part to elpa.git) for performing http requests
+* Consider using a library (preferably in elpa.git) that performs git subprocess/libgit2 calls instead of using magit (gerrit.el) or re-inventing the wheel (egerrit.el).
 
