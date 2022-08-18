@@ -7,6 +7,7 @@
 |support for commenting on changes| ✅  | ❌  |
 |faces|new ones are defined|magit faces are re-used|
 |command selection|??|transient.el menu for uploading/downloading changes|
+|CI results| ✅ (zuul via [zuul.el](https://sr.ht/~niklaseklund/zuul.el/)) | ❌  |
 
 TODO add more stuff
 
